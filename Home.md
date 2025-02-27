@@ -1,6 +1,4 @@
-# **Configuration**
-
-***
+### **Configuration**
 
 How to configure the UndeadNights Mod
 
