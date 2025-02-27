@@ -4,7 +4,11 @@ How to configure the UndeadNights Mod. Starting with version 1.0.0 the mod is co
 * main config file (to configure the mod itself)
 * horde config file (to configure the actual horde wave)
 
+---
+
 ### Main Config
+
+This section gives the locations where the main config files can be found.
 
 ${{\color{Goldenrod}\normalsize{\textsf{Fabric}}}}\$
 
@@ -20,11 +24,23 @@ The config file is stored ***per Minecraft installation / instance***: `minecraf
 ${{\color{Goldenrod}\normalsize{\textsf{Forge}}}}\$
 
 The config file is stored ***per world***: `minecraft/saves/[NAME_OF_YOUR_WORLD]/serverconfig/undeadnights-server.toml`  
-        
+_Note:_ This is different from Fabric and NeoForge!
+
+---
+  
 ### Horde Config
+
+This section describes how the actual horde waves are configured, meaning what mobs are in the waves. 
+There are two variants how a horde wave can be configured.  
+_Please note:_ only one variant can be active at the same time.  
+
+The horde config is stored under: `minecraft/config/undeadnights_horde_mobs_config.json`
+
+**Variant 1**
 
 ![horde_config_variant1](https://github.com/user-attachments/assets/7401c646-1e02-43d2-bea3-8fadf2cd0f54)
 
+**Variant 2**
 ![horde_config_variant2](https://github.com/user-attachments/assets/e5ef3685-5dd3-4a4b-bd37-7f7f40367457)
 
 
