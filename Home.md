@@ -31,10 +31,10 @@ _Note:_ This is different from Fabric and NeoForge!
 ### Horde Config
 
 This section describes how the actual horde waves are configured, meaning what mobs are in the waves. 
-There are two variants how a horde wave can be configured.  
-_Please note:_ only one variant can be active at the same time.  
+There are two variants how a horde wave can be configured. _Please note:_ only one variant can be active at the same time.  
 
-The horde config is stored under: `minecraft/config/undeadnights_horde_mobs_config.json`
+The horde config is stored under: `minecraft/config/undeadnights_horde_mobs_config.json`  
+(this location is the same for Fabric, NeoForge and Forge)
 
 **Variant 1**
 
