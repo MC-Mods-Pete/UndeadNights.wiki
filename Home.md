@@ -38,6 +38,7 @@ The horde config is stored under: `minecraft/config/undeadnights_horde_mobs_conf
 
 **Variant 1**
 
+This variant works as follows: 
 ![horde_config_variant1](https://github.com/user-attachments/assets/7401c646-1e02-43d2-bea3-8fadf2cd0f54)
 
 **Variant 2**
