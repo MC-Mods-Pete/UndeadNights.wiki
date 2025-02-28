@@ -33,7 +33,7 @@ ${{\color{Orange}\normalsize{\textsf{Note: This is different from Fabric and Neo
 ## Horde Config (mod version 1.0.0 and up)
 
 This section describes how the actual horde waves are configured, meaning what mobs are in the waves. 
-Starting with mod version ***1.0.0*** two variants can be used to configure the horde wave in a config file. With this new system you can add mobs to a horde as you like e.g. the modId `minecraft:creeper` will work (even mobIds from other installed mods work).  
+Starting with mod version ***1.0.0*** two variants can be used to configure the horde wave in a config file. With this new system you can add mobs to a horde as you like e.g. the mobId `minecraft:creeper` will work (even mobIds from other installed mods work).  
 ${{\color{Orange}\normalsize{\textsf{Please note:}}}}\$ only one variant can be active at the same time.  
  
 
