@@ -1,6 +1,6 @@
 # **Configuration**
 
-How to configure the UndeadNights Mod.  
+This page will explain how the configuration system of the UndeadNights Mod works.  
 ${{\color{Orange}\normalsize{\textsf{Important:}}}}\$ Starting with version 1.0.0 the mod is configured with ***two separate config files*** (instead of one):
 * main config file (to configure the mod itself)
 * horde config file (to configure the actual horde wave)
