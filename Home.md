@@ -9,7 +9,7 @@ ${{\color{Orange}\normalsize{\textsf{Important:}}}}\$ Starting with version 1.0.
 
 ## Main Config
 
-This section gives the locations where the main config files can be found.
+This section gives the locations where the main config files can be found. The main config file has comments for each entry that should make the values self explanatory.
 
 ${{\color{Goldenrod}\normalsize{\textsf{Fabric}}}}\$
 
