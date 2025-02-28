@@ -1,47 +1,63 @@
-## **Configuration**
+# **Configuration**
 
-How to configure the UndeadNights Mod. Starting with version 1.0.0 the mod is configured with two separate config files:
+How to configure the UndeadNights Mod.  
+${{\color{Orange}\normalsize{\textsf{Important:}}}}\$ Starting with version 1.0.0 the mod is configured with ***two separate config files*** (instead of one):
 * main config file (to configure the mod itself)
 * horde config file (to configure the actual horde wave)
 
 ---
 
-### Main Config
+## Main Config
 
 This section gives the locations where the main config files can be found.
 
 ${{\color{Goldenrod}\normalsize{\textsf{Fabric}}}}\$
 
 The config file is ***stored per Minecraft installation / instance***: `minecraft/config/undeadnights.json5`  
-exclusive on Fabric: you can install the mod "mod menu" and access the config screen
+For Fabric when playing singleplayer: you can install the mod "mod menu" and access the config screen
 
 
 ${{\color{Goldenrod}\normalsize{\textsf{NeoForge}}}}\$
 
-The config file is stored ***per Minecraft installation / instance***: `minecraft/config/undeadnights-server.toml`
+The config file is ***stored per Minecraft installation / instance***: `minecraft/config/undeadnights-server.toml`
 
 
 ${{\color{Goldenrod}\normalsize{\textsf{Forge}}}}\$
 
 The config file is stored ***per world***: `minecraft/saves/[NAME_OF_YOUR_WORLD]/serverconfig/undeadnights-server.toml`  
-_Note:_ This is different from Fabric and NeoForge!
+${{\color{Orange}\normalsize{\textsf{Note: This is different from Fabric and NeoForge!}}}}\$
 
 ---
   
-### Horde Config
+## Horde Config (mod version 1.0.0 and up)
 
 This section describes how the actual horde waves are configured, meaning what mobs are in the waves. 
-There are two variants how a horde wave can be configured. _Please note:_ only one variant can be active at the same time.  
+Starting with mod version ***1.0.0*** two variants can be used to configure the horde wave in a config file. With this new system you can add mobs to a horde as you like e.g. the modId `minecraft:creeper` will work (even mobIds from other installed mods work).  
+${{\color{Orange}\normalsize{\textsf{Please note:}}}}\$ only one variant can be active at the same time.  
+ 
 
 The horde config is stored under: `minecraft/config/undeadnights_horde_mobs_config.json`  
 (this location is the same for Fabric, NeoForge and Forge)
 
-**Variant 1**
+**Variant 1** (default)
 
-This variant works as follows: 
-![horde_config_variant1](https://github.com/user-attachments/assets/7401c646-1e02-43d2-bea3-8fadf2cd0f54)
+This variant works as follows:
+- you define the total size and the default horde mob ID for a wave
+- under hordeMobs you can define additional mobs and a chance, that this mob will spawn instead of a default horde mob (Note: if the chance is set to 100, the default mob will always be replaced by that mob)
+- even if horde mobs are replaced the max wave size will not be exceeded 
+- note: extraSpawnInfo is only used by the demolition zombie (otherwise it is ignored)
+
+Example config, with hints in red:
+![horde_config_variant1](https://github.com/user-attachments/assets/e9e27c37-83c8-4a9d-b849-4bbe45f39cd3)
 
 **Variant 2**
+
+This variant works as follows:
+- you specify all the mobs you want in your horde wave in separate entries
+- each mob entry has a countMin and countMax field, this defines the range of how many mobs of this entry will spawn (when min and max are the same exactly that amount will spawn)
+- note: extraSpawnInfo is only used by the demolition zombie (otherwise it is ignored)
+
+Example config, with hints in red:
 ![horde_config_variant2](https://github.com/user-attachments/assets/e5ef3685-5dd3-4a4b-bd37-7f7f40367457)
 
 
