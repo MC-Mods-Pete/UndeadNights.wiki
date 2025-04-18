@@ -63,17 +63,17 @@ This variant works as follows:
 - each mob entry has a countMin and countMax field, this defines the range of how many mobs of this entry will spawn (when min and max are the same exactly that amount will spawn)
 - note: extraSpawnInfo is only used by the demolition zombie (otherwise it is ignored)
 
-Example config, with hints in red:
+Example config, with hints in red (mod version 1.2.0 or above):
 ![horde_config_variant2_v1 2](https://github.com/user-attachments/assets/582b1904-0073-45b8-8985-ffc724e5b48c)
 
-_Old style_
+_Old style mod version below 1.2.0_
 
 This variant works as follows:
 - you specify all the mobs you want in your horde wave in separate entries
 - each mob entry has a countMin and countMax field, this defines the range of how many mobs of this entry will spawn (when min and max are the same exactly that amount will spawn)
 - note: extraSpawnInfo is only used by the demolition zombie (otherwise it is ignored)
 
-Example config, with hints in red:
+Example config, with hints in red (below mod version 1.2.0):
 ![horde_config_variant2](https://github.com/user-attachments/assets/e5ef3685-5dd3-4a4b-bd37-7f7f40367457)
 
 
