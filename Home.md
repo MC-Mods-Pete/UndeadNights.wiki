@@ -66,6 +66,8 @@ This variant works as follows:
 Example config, with hints in red:
 ![horde_config_variant2_v1 2](https://github.com/user-attachments/assets/582b1904-0073-45b8-8985-ffc724e5b48c)
 
+_Old style_
+
 This variant works as follows:
 - you specify all the mobs you want in your horde wave in separate entries
 - each mob entry has a countMin and countMax field, this defines the range of how many mobs of this entry will spawn (when min and max are the same exactly that amount will spawn)
