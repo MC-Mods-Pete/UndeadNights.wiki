@@ -64,7 +64,9 @@ This variant works as follows:
 - note: extraSpawnInfo is only used by the demolition zombie (otherwise it is ignored)
 
 Example config, with hints in red (mod version 1.2.0 or above):
-![horde_config_variant2_v1 2](https://github.com/user-attachments/assets/582b1904-0073-45b8-8985-ffc724e5b48c)
+![horde_config_variant2_v1 3](https://github.com/user-attachments/assets/f538cf11-d489-4d37-99ff-f12ad1f69d6f)
+
+
 
 _Old style mod version below 1.2.0_
 
