@@ -63,7 +63,7 @@ This variant works as follows:
 - each mob entry has a countMin and countMax field, this defines the range of how many mobs of this entry will spawn (when min and max are the same exactly that amount will spawn)
 - note: extraSpawnInfo is only used by the demolition zombie (otherwise it is ignored)
 
-Example config, with hints in red (mod version 1.2.0 or above):
+Example config, with hints in red (mod **version 1.2.0 or above**):
 ![horde_config_variant2_v1 3](https://github.com/user-attachments/assets/f538cf11-d489-4d37-99ff-f12ad1f69d6f)
 
 
