@@ -1,10 +1,7 @@
-# [Home](https://github.com/MC-Mods-Pete/UndeadNights/wiki)
-## [Config](https://github.com/MC-Mods-Pete/UndeadNights/wiki/Configuration)
-
 <ul>
-  <li>Top level page
+  <li>[Home](https://github.com/MC-Mods-Pete/UndeadNights/wiki)
     <ul>
-      <li>Sub-page</li>
+      <li>[Config](https://github.com/MC-Mods-Pete/UndeadNights/wiki/Configuration)</li>
       <li>Sub-page two</li>
     </ul>
 </li>
