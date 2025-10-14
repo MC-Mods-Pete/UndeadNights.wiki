@@ -1,1 +1,1 @@
-Test
+[Home](https://github.com/MC-Mods-Pete/UndeadNights/wiki)
