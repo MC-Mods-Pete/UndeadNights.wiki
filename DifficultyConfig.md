@@ -1,4 +1,31 @@
-Config 
+## Overview
+
+This section describes how the difficulty system can be configured, which was added starting with mod version _**2.0.0**_. With this new system the difficulty can be changed/increased with progressing game time. 
+
+The difficulty config is stored under: _minecraft/config/undeadnights_difficulty_config.json_
+(this location is the same for Fabric, NeoForge and Forge)
+
+_**Note:** which the addition of the difficulty system, several config options have been moved from the MainConfig to the new DifficultyConfig. Please recheck all config files, when upgrading to the new version._
+
+## Difficulty Config explained
+
+Below the default difficulty config is explained in detail. Scroll down for the default difficulty config (how it is first generated).
+
+The config consists of two main sections:
+* dynamic scaling for horde mobs (disabled by default)
+* an array of difficulty levels (only one level defined by default)
+
+### Dynamic Scaling
+
+With the first one "dynamic scaling" 4 attributes (health, damage, speed and armor) of the horde mobs can be influenced/increased. Either by the amount of players on the server / in the game or increased always after a certain amount of days. A max value for the 4 attributes can also be defined.
+
+Example: "healthScalePerPlayer": 0.05 and 5 Players on the server = 0.05 * 4 (one player is the base value) = 0.20 -> all newly spawned horde mobs get a 20% health boost.
+
+### Difficulty Levels
+
+The second section defines an array with the different "difficulty levels".
+
+### Default difficulty config
 ```
 {
   "dynamicScaling": {
