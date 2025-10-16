@@ -34,6 +34,8 @@ Example config, with hints in red (mod **version 1.2.0 or above**):
 
 
 
+***
+
 ### _Old style (mod version below 1.2.0)_
 
 This variant works as follows:
