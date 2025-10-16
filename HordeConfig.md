@@ -1,5 +1,3 @@
-## Horde Config (mod version 1.0.0 and up)
-
 This section describes how the actual horde waves are configured, meaning what mobs are in the waves. 
 Starting with mod version ***1.0.0*** two variants can be used to configure the horde wave in a config file. With this new system you can add mobs to a horde as you like e.g. the mobId `minecraft:creeper` will work (even mobIds from other installed mods work).  
 ${{\color{Orange}\normalsize{\textsf{Please note:}}}}\$ only one variant can be active at the same time.  
@@ -36,7 +34,7 @@ Example config, with hints in red (mod **version 1.2.0 or above**):
 
 
 
-_Old style mod version below 1.2.0_
+### _Old style mod version below 1.2.0_
 
 This variant works as follows:
 - you specify all the mobs you want in your horde wave in separate entries
