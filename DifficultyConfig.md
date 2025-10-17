@@ -19,7 +19,7 @@ The config consists of two main sections:
 
 ## Dynamic Scaling
 
-With the first section "dynamic scaling" 4 attributes (health, damage, speed and armor) of the horde mobs can be influenced/increased. Either by the amount of players on the server / in the game or increased always after a certain amount of days. A max value for the 4 attributes can also be defined.
+With the first section "dynamic scaling" 4 attributes (health, damage, speed and armor) of the horde mobs can be influenced/increased. Either by the amount of players on the server / in the game or increased always after a certain amount of days. A max value for the 4 attributes can also be defined. Dynamic scaling is disabled by default.
 
 Example: "healthScalePerPlayer": 0.05 and 5 Players on the server = 0.05 * 4 (one player is the base value) = 0.20 -> all newly spawned horde mobs get a 20% health boost.
 
