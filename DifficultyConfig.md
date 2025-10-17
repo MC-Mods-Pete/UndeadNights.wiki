@@ -36,7 +36,7 @@ The second section defines an array with the different "difficulty levels", each
 
 ### Difficulty level definition
 
-At the start of a difficulty level entry 4 things are defined: the difficultyName, the minimum and maximum starting day a the chance for a switch to that level to happen. With a 100% change the switch will happen on the minimum day. If the switch didn't happen before the maximum day, it will always on the day maximum is set to.
+At the start of a difficulty level entry 4 things are defined: the difficultyName, the minimum and maximum starting day a the chance for and switch to that level to happen. With a 100% change the switch will happen on the minimum day. If the switch didn't happen before the maximum day, it will always on the day maximum is set to.
 
 ### difficultySettingsHordeNights
 
