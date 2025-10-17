@@ -126,7 +126,9 @@ With this subsection the Horde Lure effect settings can be changed with changing
 
 Below you find an example with 3 difficulty levels and dynamicScaling removed from the config.
 
-_**Note**: for this you need to have 5 hordes defined in a HordesConfig variant 2._
+_**Note**_
+* for this you need to have 5 hordes defined in a HordesConfig variant 2
+* for difficulty levels 2 and 3 only the relevant changed elements are present
 
 ```
 {
