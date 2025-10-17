@@ -15,6 +15,8 @@ The config consists of two main sections:
 * dynamic scaling for horde mobs (disabled by default)
 * an array of difficulty levels (only one level defined by default)
 
+<img width="350" height="500" alt="default_difficulty_config_layout" src="https://github.com/user-attachments/assets/60d17518-4294-41b8-8cae-7345972d014c" />
+
 ## Dynamic Scaling
 
 With the first section "dynamic scaling" 4 attributes (health, damage, speed and armor) of the horde mobs can be influenced/increased. Either by the amount of players on the server / in the game or increased always after a certain amount of days. A max value for the 4 attributes can also be defined.
@@ -121,6 +123,10 @@ With this subsection the Horde Lure effect settings can be changed with changing
 }
 ```
 # Examples
+
+Below you find and example with 3 difficulty levels and dynamicScaling removed from the config.
+
+_**Note**: for this you need to have 5 hordes defined in a HordesConfig variant 2._
 
 ```
 {
