@@ -6,6 +6,12 @@ ${{\color{Orange}\normalsize{\textsf{Please note:}}}}\$ only one variant can be 
 The horde config is stored under: `minecraft/config/undeadnights_horde_mobs_config.json`  
 (this location is the same for Fabric, NeoForge and Forge)
 
+Changes with version 2.0.0: it is now possible to add custom target entities for the horde mobs. This is optional and can be left out.
+
+<img width="317" height="176" alt="Bildschirmfoto vom 2025-10-17 08-12-58" src="https://github.com/user-attachments/assets/fcbccf78-4b9b-4081-9432-5afe4d0499e4" />
+
+
+
 **Variant 1** (default)
 
 This variant works as follows:
